@@ -6,4 +6,4 @@ print(log)
 return log
 # Test
 log_prediction("TXN001", "FRAUD", 92.5)
-log_prediction("TXN002", "LEGITIMATE", 98.1)
+log_prediction("TXN002", "LEGITIMATE", 98.1)git 
