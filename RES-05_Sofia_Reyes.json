@@ -1,0 +1,5 @@
+{
+  "candidate": "Sofia Reyes",
+  "label": "Strong match for JD-03 (React Frontend)",
+  "text": "SOFIA REYES\nsofia.reyes@email.com | New York, NY | github.com/sofiareyes\n\nWORK EXPERIENCE\n\nFrontend Developer – PixelCraft Studio (2021 – Present)\n- Built component library of 40+ reusable React components with TypeScript\n- Implemented Figma designs pixel-perfectly; collaborated daily with UX designer\n- Used Tailwind CSS for styling; achieved WCAG 2.1 AA accessibility compliance\n- Wrote Jest + React Testing Library tests; maintained 88% component coverage\n- Optimised Core Web Vitals: improved LCP from 4.2s to 1.8s on main product page\n\nJunior Frontend Developer – Webify Agency (2019 – 2021)\n- Developed client websites in React; consumed REST APIs for dynamic content\n- Migrated legacy jQuery codebase to React; improved maintainability significantly\n\nSKILLS\nReact.js, TypeScript, Next.js, Tailwind CSS, Jest, React Testing Library,\nREST API consumption, Git, Figma, WCAG accessibility, Core Web Vitals\n\nEDUCATION\nB.Sc. Computer Science – Fordham University (2019)"
+}

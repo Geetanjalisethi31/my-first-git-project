@@ -1,0 +1,5 @@
+{
+  "candidate": "Marcus O'Brien",
+  "label": "Partial match for JD-01 — strong Python but no cloud/K8s",
+  "text": "MARCUS O'BRIEN\nmarcus.obrien@email.com | Dublin, Ireland\n\nWORK EXPERIENCE\n\nPython Developer – FinServ Solutions (2020 – Present)\n- Developed internal REST APIs using Flask and FastAPI for reporting dashboards\n- Managed PostgreSQL databases; wrote complex queries and stored procedures\n- Wrote unit tests with pytest, maintaining 85% coverage\n- Used Git and GitHub for version control; participated in PR reviews\n\nJunior Software Engineer – WebAgency Dublin (2018 – 2020)\n- Built backend features in Python/Django for client web applications\n- Worked with MySQL databases; handled schema changes and migrations\n\nSKILLS\nPython, FastAPI, Flask, Django, PostgreSQL, MySQL, pytest, Git, REST APIs\n\nEDUCATION\nB.Sc. Software Engineering – Dublin City University (2018)\n\nPERSONAL PROJECTS\n- Built a personal finance tracker using FastAPI + PostgreSQL, deployed on a VPS using Nginx"
+}
