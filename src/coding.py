@@ -48,7 +48,7 @@ async def analyze_resume(
 
 import streamlit as st
 
-st.title("Resume Analyzer")
+st.title("Resume Analyzerr")
 
 uploaded_file = st.file_uploader("Upload Resume (PDF)", type=["pdf"])
 job_description = st.text_area("Job Description (optional)")
